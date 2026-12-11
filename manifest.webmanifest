@@ -1,23 +1,23 @@
 {
-  "name": "AL HAFEZ WEB",
+  "name": "AH13 — أحمد محمد عبد الحافظ",
   "short_name": "AH13",
-  "description": "AL HAFEZ WEB — Web & App Developer",
+  "description": "AH13 developer portfolio and applications",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#070b1b",
   "theme_color": "#070b1b",
-  "lang": "en",
-  "dir": "ltr",
+  "lang": "ar",
+  "dir": "rtl",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "./assets/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "./assets/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
